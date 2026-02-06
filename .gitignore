@@ -1,0 +1,24 @@
+# Зависимости и сборка
+node_modules/
+dist/
+client/dist/
+server/dist/
+
+# Секреты и окружение
+.env
+.env.local
+.env.*.local
+
+# Логи и кэш
+*.log
+.npm
+.cache
+
+# IDE и ОС
+.vscode/
+.idea
+.DS_Store
+Thumbs.db
+
+# Артефакты TypeScript
+*.tsbuildinfo
